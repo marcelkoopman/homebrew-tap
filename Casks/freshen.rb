@@ -8,7 +8,7 @@ cask "freshen" do
   homepage "https://heronlabs.app"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Freshen.app"
 
