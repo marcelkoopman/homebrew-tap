@@ -1,6 +1,6 @@
 cask "freshen" do
-  version "0.1.7"
-  sha256 "adec97320f462a4b9656f930225303a7029b138933af22bacfa530d06584f7a9"
+  version "0.1.8"
+  sha256 "0ec2d892b2ac96bd8e80da9781d3ed9c02e14d7e792229d848da380e607636fb"
 
   url "https://github.com/marcelkoopman/freshen-releases/releases/download/freshen-v#{version}/freshen-#{version}.dmg"
   name "Freshen"
